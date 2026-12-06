@@ -1,0 +1,6 @@
+{
+  "name": "Sahulat",
+  "description": "Sahulat — Pakistan's everyday services super-app for booking verified home services, home healthcare, and everyday needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
