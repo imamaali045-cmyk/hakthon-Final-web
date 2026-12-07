@@ -29,10 +29,11 @@ export function createSahulatBackend() {
     if (!origin) return callback(null, true);
     const appUrl = process.env.APP_URL?.trim();
     if (
-      origin.startsWith('http://localhost:') ||
+       origin.startsWith('http://localhost:') ||
       origin.startsWith('http://127.0.0.1:') ||
       (appUrl && origin === appUrl) ||
-      origin.endsWith('.run.app')
+      origin.endsWith('.run.app') ||
+      origin.endsWith('.vercel.app')
     ) {
       return callback(null, true);
     }
